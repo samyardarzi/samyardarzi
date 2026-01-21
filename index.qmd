@@ -1,0 +1,21 @@
+---
+title: "Samyar"
+---
+
+## About
+
+I am Samyar, a graduate student interested in applied economics, data analysis, and empirical research.
+
+## Research Interests
+
+- Applied econometrics  
+- Policy evaluation  
+- Replication and reproducible research  
+
+## Course Work
+
+- **EEFE 530**: Problem sets and replication exercises (links will be added as I complete them)
+
+## Links
+
+- GitHub: https://github.com/samyardarzi/samyardarzi
